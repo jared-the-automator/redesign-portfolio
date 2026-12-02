@@ -231,10 +231,19 @@ dialog.lightbox .icon-btn { border-color: var(--paper); background: transparent;
 .shop-item video, .shop-item img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: var(--paper-2); border-radius: 2px; }
 .shop-item .price { font-family: var(--display); font-size: var(--step-1); font-weight: 700; }
 .shop-item .status { font-family: var(--caps); letter-spacing: 0.05em; color: var(--rust); }
+.certificate-photo { margin: 0; }
+.certificate-photo img { width: 100%; height: auto; border-radius: 2px; }
+.certificate-photo figcaption { font-size: var(--step--1); margin-top: 0.6rem; }
+.stack-figs { display: grid; gap: 1.5rem; align-content: start; }
+.stack-figs figure { margin: 0; }
+.bench-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.5rem); }
+.bench-photos figure { margin: 0; }
+.bench-photos img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 2px; }
+.bench-photos .wide { grid-column: span 2; display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+.bench-photos .wide img { aspect-ratio: auto; height: 100%; min-height: 0; }
+.bench-photos figcaption { font-size: var(--step--1); color: var(--ink-2); margin-top: 0.6rem; }
+@media (max-width: 600px) { .bench-photos { grid-template-columns: 1fr 1fr; align-items: start; } .bench-photos .wide { display: block; } .bench-photos .wide img { aspect-ratio: 4 / 3; height: auto; } }
 .certificate { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; }
-.certificate-card { aspect-ratio: 7 / 5; border: 2px solid var(--tan); outline: 1px solid var(--tan); outline-offset: -10px; display: grid; place-content: center; text-align: center; padding: 2rem; font-family: var(--display); }
-.certificate-card b { display: block; font-size: var(--step-2); line-height: 1.1; }
-.certificate-card span { font-family: var(--caps); letter-spacing: 0.06em; color: var(--tan); }
 @media (max-width: 860px) { .certificate { grid-template-columns: 1fr; } }
 
 /* ---------- Reviews page ---------- */
