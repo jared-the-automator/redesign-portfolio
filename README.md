@@ -122,7 +122,7 @@ Each redesign is a single-file HTML prototype that opens in any browser. If you 
 | [Acadian Woods Custom Traditional Bows](https://jared-the-automator.github.io/redesign-portfolio/acadianwoods.com/) | Custom traditional bows | Pineville, LA |
 | [Revenant Custom Rifles](https://jared-the-automator.github.io/redesign-portfolio/revenantcustomrifles.com/) | Custom hunting rifles | USA |
 | [Smokey River Bows](https://jared-the-automator.github.io/redesign-portfolio/smokeyriverbows.net/) | Handmade traditional archery bows | Wichita, KS |
-| [Newfound Woodworks](https://jared-the-automator.github.io/redesign-portfolio/newfound.com/) | Cedar strip boat kits | Newfound, NH |
+| [Newfound Woodworks](https://jared-the-automator.github.io/redesign-portfolio/newfound.com/) | Cedar strip boat kits | Bristol, NH |
 | [Jeff Smith's Custom Saddles](https://jared-the-automator.github.io/redesign-portfolio/jeffsmithscustomsaddles.com/) | Custom western saddles | Texas, USA |
 | [Traditional Archery Products](https://jared-the-automator.github.io/redesign-portfolio/traditionalarcheryproducts.com/) | Archery tools & supplies | Idaho Springs, CO |
 | [Natural Birch Bark Canoes](https://jared-the-automator.github.io/redesign-portfolio/naturalbirchbarkcanoes.com/) | Handcrafted birch bark canoes | Ontario, Canada |
@@ -138,12 +138,12 @@ Each redesign is a single-file HTML prototype that opens in any browser. If you 
 | [The Taxidermy Studio](https://jared-the-automator.github.io/redesign-portfolio/thetaxidermystudio.net/) | Taxidermy studio | Northeastern Pennsylvania |
 | [Trail Saddles by Steele](https://jared-the-automator.github.io/redesign-portfolio/steelesaddle.com/) | Custom trail saddles | McEwen, Tennessee |
 | [Caddo Watershed](https://jared-the-automator.github.io/redesign-portfolio/caddowatershed.com/) | Wooden canoe builder | Gordon, TX |
-| [Jim's Boatworks](https://jared-the-automator.github.io/redesign-portfolio/jimsboatworks.com/) | Custom rowboats and duck boats | Upstate New York |
+| [Jim's Boatworks](https://jared-the-automator.github.io/redesign-portfolio/jimsboatworks.com/) | Custom rowboats and duck boats | Morgan, MN |
 | [The Knife Maker](https://jared-the-automator.github.io/redesign-portfolio/theknifemaker.com/) | Custom hand-forged knives | Unknown |
 | [The Village Gunsmith](https://jared-the-automator.github.io/redesign-portfolio/thevillagegunsmith.com/) | Gunsmith & Firearm Dealer | North Dartmouth, MA |
-| [Big Wild Adventures](https://jared-the-automator.github.io/redesign-portfolio/bigwildadventures.com/) | Guided wilderness backpacking trips | Gardiner, MT |
+| [Big Wild Adventures](https://jared-the-automator.github.io/redesign-portfolio/bigwildadventures.com/) | Guided wilderness backpacking trips | Livingston, MT |
 | [Jimmy D's River Bugs](https://jared-the-automator.github.io/redesign-portfolio/jimmydsriverbugs.com/) | Custom hand tied jigs | Sartell, MN |
-| [Big Jim's Bow Company](https://jared-the-automator.github.io/redesign-portfolio/bigjimsbowcompany.com/) | Custom longbows & traditional archery | Albany, GA |
+| [Big Jim's Bow Company](https://jared-the-automator.github.io/redesign-portfolio/bigjimsbowcompany.com/) | Custom longbows & traditional archery | Sylvester, GA |
 | [Homer Decoys](https://jared-the-automator.github.io/redesign-portfolio/homerdecoys.com/) | Foam decoys & decoy heads | Conowingo, MD |
 | [Jim Taylor Custom Saddlery](https://jared-the-automator.github.io/redesign-portfolio/jimtaylorsaddlery.com/) | Custom western saddles | Texas |
 | [TallTines Traditional Archery](https://jared-the-automator.github.io/redesign-portfolio/talltinesarchery.com/) | Custom traditional bows | Kansas, USA |
@@ -229,7 +229,7 @@ Each redesign is a single-file HTML prototype that opens in any browser. If you 
 | [Coronado Animal Clinic](https://jared-the-automator.github.io/redesign-portfolio/coronadovets.com/) | Veterinary clinic | El Paso, TX |
 | [TEXAVET](https://jared-the-automator.github.io/redesign-portfolio/texavet.com/) | Mobile veterinary clinic | Houston, TX |
 | [Kreiser Fuels](https://jared-the-automator.github.io/redesign-portfolio/kreiserfuels.com/) | Heating oil & propane delivery | South-Central PA |
-| [Welch Heating Oil](https://jared-the-automator.github.io/redesign-portfolio/welchheatingoil.com/) | Heating oil, diesel & kerosene delivery | Saco, ME |
+| [Welch Heating Oil](https://jared-the-automator.github.io/redesign-portfolio/welchheatingoil.com/) | Heating oil, diesel & kerosene delivery | York, ME |
 | [Front Street Shipyard](https://jared-the-automator.github.io/redesign-portfolio/frontstreetshipyard.com/) | Custom boat builder & marina | Belfast, ME |
 | [Conroy's Oil Service](https://jared-the-automator.github.io/redesign-portfolio/conroysoil.com/) | Heating oil & kerosene delivery | Saco, ME |
 | [Fly Fisher Guy](https://jared-the-automator.github.io/redesign-portfolio/flyfisherguy.com/) | Custom fly rods & precision wing burners | Albuquerque, NM |
@@ -238,8 +238,8 @@ Each redesign is a single-file HTML prototype that opens in any browser. If you 
 | [Will Bowmaker](https://jared-the-automator.github.io/redesign-portfolio/willbowmaker.com/) | Handcrafted traditional bows | Poland |
 | [Grau Funeral Homes](https://jared-the-automator.github.io/redesign-portfolio/graufuneralhomes.com/) | Funeral Homes | Monona, IA |
 | [2Hawks](https://jared-the-automator.github.io/redesign-portfolio/2hawks.net/) | Precision forged tomahawks | Missouri, USA |
-| [Damon Howatt](https://jared-the-automator.github.io/redesign-portfolio/damonhowatt.com/) | Traditional bows & longbows | Lebanon, OR |
-| [Waverly Oil](https://jared-the-automator.github.io/redesign-portfolio/waverlyoil.com/) | Heating oil delivery | Milford & Manomet, MA |
+| [Damon Howatt](https://jared-the-automator.github.io/redesign-portfolio/damonhowatt.com/) | Traditional bows & longbows | Cottage Grove, OR |
+| [Waverly Oil](https://jared-the-automator.github.io/redesign-portfolio/waverlyoil.com/) | Heating oil delivery | Brockton, MA |
 | [Portland Veterinary Emergency & Specialty Care](https://jared-the-automator.github.io/redesign-portfolio/pvesc.com/) | Veterinary emergency & specialty care | Portland, ME |
 | [Tebo Custom Bamboo Fly Rods](https://jared-the-automator.github.io/redesign-portfolio/tebobambooflyrods.com/) | Custom bamboo fly rods | FL |
 | [Rural Propane Services](https://jared-the-automator.github.io/redesign-portfolio/ruralpropane.net/) | Propane delivery & services | Eureka, MT |
@@ -260,7 +260,7 @@ Each redesign is a single-file HTML prototype that opens in any browser. If you 
 | [Arlington Fuel Oil Co.](https://jared-the-automator.github.io/redesign-portfolio/arlfuel.com/) | Heating oil delivery | Arlington, MA |
 | [Carey's Oil](https://jared-the-automator.github.io/redesign-portfolio/careysoil.com/) | Heating oil delivery | Whitman, MA |
 | [Stonefly Outfitters](https://jared-the-automator.github.io/redesign-portfolio/stoneflyoutfitters.com/) | Guided fly fishing outfitter | Montana, USA |
-| [Kauffman Gas](https://jared-the-automator.github.io/redesign-portfolio/kauffmangas.com/) | Propane delivery & HVAC | Cochranville, PA |
+| [Kauffman Gas](https://jared-the-automator.github.io/redesign-portfolio/kauffmangas.com/) | Propane delivery & HVAC | Atglen, PA |
 | [Northwood Vet](https://jared-the-automator.github.io/redesign-portfolio/northwoodvet.com/) | Mixed practice veterinary clinic | Northwood area |
 | [Williams Energy](https://jared-the-automator.github.io/redesign-portfolio/mywilliamsenergy.com/) | Heating oil, propane & HVAC | South Shore, MA |
 | [Wood Wildlife Studio](https://jared-the-automator.github.io/redesign-portfolio/woodwildlifestudio.com/) | Taxidermy & trophy mounts | San Angelo, TX |
@@ -307,7 +307,7 @@ Each redesign is a single-file HTML prototype that opens in any browser. If you 
 | [North Arlington Animal Clinic](https://jared-the-automator.github.io/redesign-portfolio/northarlingtonvet.com/) | Small-animal veterinary clinic, serving Columbus since 1972, voted Best Vet in Columbus 2018 | Columbus, OH |
 | [Heritage Longbows](https://jared-the-automator.github.io/redesign-portfolio/heritagelongbows.co.uk/) | Traditional English longbows & custom arrows, NFAS 2017 champion | Staffordshire, England |
 | [Nakashento](https://jared-the-automator.github.io/redesign-portfolio/nakashento.com/) | Handmade terrariums, artwork, and fly-fishing pieces | Not stated on site |
-| [Hickory Hill Smokehouse](https://jared-the-automator.github.io/redesign-portfolio/hickoryhillsmokehouse.com/) | Smokehouse, smoked bacon, hams and custom meat processing | Not stated on site |
+| [Hickory Hill Smokehouse](https://jared-the-automator.github.io/redesign-portfolio/hickoryhillsmokehouse.com/) | Smokehouse, smoked bacon, hams and custom meat processing | Esperance, NY |
 | [Dupont Veterinary Clinic](https://jared-the-automator.github.io/redesign-portfolio/dupontvetclinic.com/) | Small-animal veterinary clinic, independent and Fear Free, serving Dupont Circle since 1991 | Washington DC |
 | [Northwest Pointing Labrador Club](https://jared-the-automator.github.io/redesign-portfolio/nwpointinglabs.org/) | Pointing Labrador retriever club, APLA hunt tests & breeder classifieds | Pacific Northwest (WA, OR, ID) |
 | [Hometown Fuel LLC](https://jared-the-automator.github.io/redesign-portfolio/myhometownfuel.com/) | Heating oil delivery, automatic delivery, budget plans & 24 hour emergency service | Newtown, CT (Fairfield County) |
@@ -343,7 +343,7 @@ Each redesign is a single-file HTML prototype that opens in any browser. If you 
 | [Discovery Fly Fishing](https://jared-the-automator.github.io/redesign-portfolio/discoveryflyfishing.com/) | Fly shop, fly casting instruction & fly tying materials | Portland, OR |
 | [River Bend Propane Inc](https://jared-the-automator.github.io/redesign-portfolio/riverbendpropane.com/) | Propane delivery, installation, repair and conversion, locally owned since 2024 | River Bend, North Georgia |
 | [seethis.earth](https://jared-the-automator.github.io/redesign-portfolio/seethis.earth/) | Survival and preparedness books, classic literature, and printed goods from an independent press | Not stated (online shop) |
-| [Nick's Diesel Repair](https://jared-the-automator.github.io/redesign-portfolio/nicksdieselrepair.com/) | Mobile diesel repair and service, certified diesel tech, on-site diagnostics and repairs at the truck | 727 area, Florida |
+| [Nick's Diesel Repair](https://jared-the-automator.github.io/redesign-portfolio/nicksdieselrepair.com/) | Mobile diesel repair and service, certified diesel tech, on-site diagnostics and repairs at the truck | Hudson, FL |
 | [Yankee Service Company](https://jared-the-automator.github.io/redesign-portfolio/yankeeserviceco.com/) | Waste oil furnaces, coil tube boilers & burners, sales/parts/service, Connecticut's exclusive Clean Burn distributor | Connecticut |
 | [Hidden Basin Outfitters](https://jared-the-automator.github.io/redesign-portfolio/hiddenbasin.com/) | Guided elk, moose, big-horn sheep and deer hunts with pack horses | Jackson Hole, WY |
 | [McCoy Millwork](https://jared-the-automator.github.io/redesign-portfolio/mccoymillwork.com/) | Moulding and stair supply, custom millwork, lumber and mantels, serving Portland since 1946 | Portland, OR |
@@ -358,7 +358,7 @@ Each redesign is a single-file HTML prototype that opens in any browser. If you 
 | [A-Town Diesel Repair](https://jared-the-automator.github.io/redesign-portfolio/atowndiesel.com/) | diesel-fleet-service | Auburn, CA |
 | [406 Processing & Taxidermy](https://jared-the-automator.github.io/redesign-portfolio/406-processing.com/) | Wild game processing, taxidermy, hide tanning, live stock handling, and European mounts | Montana |
 | [Lund Equine Surgery & Sports Medicine](https://jared-the-automator.github.io/redesign-portfolio/lundequine.com/) | Equine surgery hospital: board-certified surgical specialty, lameness and sports medicine, general medicine and reproduction | Billings, MT (serves MT & WY) |
-| [Front Range Gun Dog](https://jared-the-automator.github.io/redesign-portfolio/frontrangegundog.com/) | Gun dog supply shop: training and tracking collars, bird launchers, kennels and custom nameplates, with Dogtra and Garmin electronics | Colorado Springs, CO |
+| [Front Range Gun Dog](https://jared-the-automator.github.io/redesign-portfolio/frontrangegundog.com/) | Gun dog supply shop: training and tracking collars, bird launchers, kennels and custom nameplates, with Dogtra and Garmin electronics | Broomfield, CO |
 | [Northwest Industrial Equipment](https://jared-the-automator.github.io/redesign-portfolio/oilburners.com/) | Waste oil heaters and commercial boilers: PEP, Firelake and CleanEnergy systems, OEM parts and factory-authorized service | US and Canada |
 | [Faulkner Outdoor Furniture](https://jared-the-automator.github.io/redesign-portfolio/faulkneroutdoorfurniture.com/) | Handmade custom outdoor furniture | Iron Station, NC |
 | [Custom Trout Flies](https://jared-the-automator.github.io/redesign-portfolio/customtroutflies.ca/) | Custom hand-tied stillwater trout flies: chironomids, leeches, caddis patterns, fly packs, and kits | Kamloops, BC |
