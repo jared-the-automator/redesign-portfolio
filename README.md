@@ -14,6 +14,7 @@ Each redesign is a single-file HTML prototype that opens in any browser. If you 
 
 | Business | Niche | Location |
 | --- | --- | --- |
+| [Dale's Decoy Den](https://jared-the-automator.github.io/redesign-portfolio/dalesdecoyden.com/) | Hand-carved hollow cedar duck decoys, vintage calls, hunting books, shotguns & sporting art | Albany, OH |
 | [Speed Wrench](https://jared-the-automator.github.io/redesign-portfolio/speedwrench.com/) | Heavy-duty truck, bus, RV & on-site mobile repair, employee owned since 1989 | Hudsonville, MI |
 | [Hutchinson Small Animal Hospital](https://jared-the-automator.github.io/redesign-portfolio/hutchinsonsmallanimalhospital.com/) | Small animal veterinary care: vaccines, dental, surgery, and in-house lab | Hutchinson, KS |
 | [Supreme Auto Repair](https://jared-the-automator.github.io/redesign-portfolio/supremeautorepairnh.com/) | NH state inspections, brakes, and oil changes for Manchester drivers | Manchester, NH |
