@@ -379,3 +379,4 @@ Each redesign is a single-file HTML prototype that opens in any browser. If you 
 | [Peter Scot Dugovic](https://jared-the-automator.github.io/redesign-portfolio/dugovic.com/) | Painter: atmospheric interiors, signs, cars & still life series | New York & Maine |
 | [Puglia's Sporting Goods](https://jared-the-automator.github.io/redesign-portfolio/pugliasnola.com/) | Hunting, fishing, firearms and marine supplies store, locally owned for over forty years | Metairie, LA |
 | [Chimney Rock Hollow](https://jared-the-automator.github.io/redesign-portfolio/chimneyrockhollow.net/) | Privately owned trout fishery and cabin lodging: catch and release water, cabin rentals, hiking trails and a waterfall | Salina, Oklahoma |
+| [7wtCharters](https://jared-the-automator.github.io/redesign-portfolio/7wtcharters.com/) | Fly fishing charters on the Emerald Coast: skiff, kayak, tarpon and dock lights sight-fishing | Santa Rosa Beach, FL |
