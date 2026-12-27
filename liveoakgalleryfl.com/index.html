@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live Oak Gallery: Art Inspired By Nature in Apalachicola, FL</title>
+<meta name="description" content="Original wildlife, sporting and coastal art in a restored 1930s house at the north end of Market Street, historic downtown Apalachicola, Florida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ArtGallery",
+  "name": "Live Oak Gallery",
+  "description": "Fine art inspired by nature: an intriguing mix of traditional and contemporary art in a restored 1930s house on the edge of historic downtown Apalachicola, Florida.",
+  "url": "https://www.liveoakgalleryfl.com/",
+  "telephone": "850-370-1042",
+  "email": "info@liveoakgalleryfl.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "156 Market Street",
+    "addressLocality": "Apalachicola",
+    "addressRegion": "FL",
+    "postalCode": "32320",
+    "addressCountry": "US"
+  },
+  "openingHours": "We-Sa 12:00-17:00",
+  "sameAs": [
+    "https://www.facebook.com/liveoakgallery/",
+    "https://www.instagram.com/liveoakgallery/"
+  ]
+}
+</script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        cream: '#f7f4ec',
+        parch: '#efe9db',
+        olive: '#5a6647',
+        olivedeep: '#46523a',
+        sage: '#e6e8dc',
+        espresso: '#262219',
+        muted: '#6b6558'
+      },
+      fontFamily: {
+        display: ['"DM Serif Display"', 'serif'],
+        body: ['Inter', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; background: #f7f4ec; color: #262219; }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body class="antialiased">
+
+<!-- Nav -->
+<header class="sticky top-0 z-50 bg-cream/95 backdrop-blur border-b border-sage">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
+    <a href="https://www.liveoakgalleryfl.com/" class="flex items-center shrink-0">
+      <img src="https://www.liveoakgalleryfl.com/wp-content/uploads/2019/10/live-oak-gallery-logo@2x.jpg" alt="Live Oak Gallery Apalachicola Florida" class="h-10 w-auto rounded-xl">
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-[15px] font-medium text-espresso">
+      <a href="#art" class="hover:text-olive transition-colors">The Art</a>
+      <a href="#story" class="hover:text-olive transition-colors">Our Story</a>
+      <a href="https://www.liveoakgalleryfl.com/artists-shows/" class="hover:text-olive transition-colors">Artists</a>
+      <a href="https://www.liveoakgalleryfl.com/about/" class="hover:text-olive transition-colors">About</a>
+    </nav>
+    <a href="#visit" class="shrink-0 bg-olive text-white text-[15px] font-semibold px-5 py-2.5 rounded-xl hover:bg-olivedeep transition-colors">Plan a visit</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="relative min-h-[100dvh] flex items-center">
+  <img src="https://www.liveoakgalleryfl.com/wp-content/uploads/2021/07/Apalachicola-Art-Gallery-Live-Oak-Gallery-Front-Entrance.jpg" alt="Apalachicola Art Gallery - Live Oak Gallery - Front Entrance" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0" style="background: rgba(22,20,15,0.66);"></div>
+  <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(22,20,15,0.55), rgba(22,20,15,0) 55%);"></div>
+  <div class="relative max-w-6xl mx-auto px-5 w-full py-28">
+    <p class="text-sage/90 text-xs font-semibold tracking-[0.28em] uppercase mb-5">Apalachicola, Florida</p>
+    <h1 class="font-display text-white text-5xl md:text-7xl leading-[1.05] max-w-3xl">Art inspired by nature, in a house from the 1930s</h1>
+    <p class="text-white/85 text-lg md:text-xl mt-6 max-w-xl">Wildlife, sporting and coastal paintings at the north end of Market Street, historic downtown Apalachicola.</p>
+    <div class="flex flex-wrap gap-4 mt-9">
+      <a href="#art" class="bg-olive text-white font-semibold px-7 py-3.5 rounded-xl hover:bg-olivedeep transition-colors">See the art</a>
+      <a href="#visit" class="border border-white/50 text-white font-semibold px-7 py-3.5 rounded-xl hover:bg-white/10 transition-colors">Hours and directions</a>
+    </div>
+  </div>
+</section><!-- Primary product section: the art -->
+<section id="art" class="max-w-6xl mx-auto px-5 py-24">
+  <div class="grid md:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <img src="https://www.liveoakgalleryfl.com/wp-content/uploads/2019/10/Inside-of-the-gallery-300x218.jpg" alt="Inside of the gallery" class="w-full rounded-xl object-cover">
+      <p class="text-muted text-sm mt-3">Inside the gallery: wood, natural light, and room for the work to breathe.</p>
+    </div>
+    <div class="reveal">
+      <p class="text-olive text-sm font-semibold tracking-[0.18em] uppercase mb-4">On the walls</p>
+      <h2 class="font-display text-4xl md:text-5xl leading-tight">An intriguing mix of traditional and contemporary art</h2>
+      <div class="mt-8 space-y-7">
+        <div class="flex gap-5">
+          <span class="font-display text-2xl text-olive leading-none pt-1">01</span>
+          <p class="text-[17px] leading-relaxed">Original paint photographs and works on paper, with a focus the gallery has carried since day one: nature, wildlife and sporting subjects.</p>
+        </div>
+        <div class="flex gap-5">
+          <span class="font-display text-2xl text-olive leading-none pt-1">02</span>
+          <p class="text-[17px] leading-relaxed">Guest artist shows, workshops and special events in a range of art forms, including plein air demos and pastel demonstrations with refreshments and a social hour.</p>
+        </div>
+        <div class="flex gap-5">
+          <span class="font-display text-2xl text-olive leading-none pt-1">03</span>
+          <p class="text-[17px] leading-relaxed">A living and studio space for visiting artists and writers to work, relax, host shows and more, right in the middle of historic downtown.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Secondary section: the story split, reversed -->
+<section id="story" class="bg-sage/50">
+  <div class="max-w-6xl mx-auto px-5 py-24 grid md:grid-cols-2 gap-12 items-center">
+    <div class="reveal order-2 md:order-1">
+      <p class="text-muted text-sm font-medium mb-4">The house and the oak</p>
+      <h2 class="font-display text-4xl md:text-5xl leading-tight">A house from the 1930s, a tree the size of a room, and a year of restoration</h2>
+      <div class="mt-7 space-y-5 text-[17px] leading-relaxed">
+        <p>In April of 2018, gallery owners Andrea Comstock and Brian O'Meara purchased a small house on a quarter-acre of land at the edge of Apalachicola's commercial downtown district, with a magnificent live oak tree at its rear.</p>
+        <p class="font-display text-2xl text-olive">One of its branches rested comfortably on the roof of a faded red tin shed. We knew it was meant to be.</p>
+        <p>What followed was a year of careful restoration, led by Brian, of a house originally built in the 1930s. The gallery opened its doors in the fall of 2019 as an art gallery devoted to nature and wildlife subjects.</p>
+        <p class="font-display text-xl text-espresso">A space full of wood and natural light where artists and their audience can discover each other.</p>
+      </div>
+    </div>
+    <div class="reveal order-1 md:order-2 relative">
+      <img src="https://www.liveoakgalleryfl.com/wp-content/uploads/2019/10/Gallery-oak-branch-on-shed-300x218.jpg" alt="Gallery oak branch on shed" class="w-full rounded-xl object-cover">
+      <img src="https://www.liveoakgalleryfl.com/wp-content/uploads/2021/07/Live-Oak-Gallery-Apalachicola-Florida-Tub-of-Flowers.jpg" alt="Live Oak Gallery Apalachicola Florida Tub of Flowers" class="hidden md:block absolute -bottom-10 -left-8 w-40 rounded-xl object-cover border-4 border-cream shadow-lg">
+    </div>
+  </div>
+</section><!-- History band: the bay, the town, the eye that feeds the art -->
+<section id="gallery" class="bg-olive text-cream">
+  <div class="max-w-6xl mx-auto px-5 py-24">
+    <div class="max-w-3xl reveal">
+      <p class="text-sm font-medium mb-4 text-sage">Where the subjects come from</p>
+      <h2 class="font-display text-4xl md:text-5xl leading-tight">One of the most productive, resource-rich estuaries in the northern hemisphere</h2>
+      <p class="text-cream/85 text-lg mt-6 leading-relaxed">The Apalachicola Bay, river and floodplain, with its pine forests, wetlands and coastal marshes, is home to over a hundred species of fish and a sanctuary for nesting bald eagles, loggerhead sea turtles and migratory birds.</p>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-14 reveal">
+      <figure>
+        <img src="https://www.liveoakgalleryfl.com/wp-content/uploads/2019/10/Early-Days.jpg" alt="Live Oak Gallery before renovations" class="w-full h-56 object-cover rounded-xl">
+        <figcaption class="text-cream/75 text-sm mt-2">The gallery before renovations</figcaption>
+      </figure>
+      <figure>
+        <img src="https://www.liveoakgalleryfl.com/wp-content/uploads/2019/10/Old-photo-of-Apalachicola-300x218.jpg" alt="Old photo of Apalachicola" class="w-full h-56 object-cover rounded-xl">
+        <figcaption class="text-cream/75 text-sm mt-2">Old photo of Apalachicola</figcaption>
+      </figure>
+      <figure>
+        <img src="https://www.liveoakgalleryfl.com/wp-content/uploads/2019/10/People-standing-by-a-train-300x218.jpg" alt="People standing by a train" class="w-full h-56 object-cover rounded-xl">
+        <figcaption class="text-cream/75 text-sm mt-2">Apalachicola, rail era</figcaption>
+      </figure>
+      <figure>
+        <img src="https://www.liveoakgalleryfl.com/wp-content/uploads/2019/10/Oyster-boat-painting-300x218.jpg" alt="Oyster boat painting" class="w-full h-56 object-cover rounded-xl">
+        <figcaption class="text-cream/75 text-sm mt-2">An oyster boat painting</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Credibility: the people, from the gallery's own story -->
+<section id="owners" class="max-w-6xl mx-auto px-5 py-24">
+  <div class="grid md:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <img src="https://www.liveoakgalleryfl.com/wp-content/uploads/2019/10/Andrea-and-Brian-300x218.jpg" alt="Andrea and Brian" class="w-full rounded-xl object-cover">
+    </div>
+    <div class="reveal">
+      <p class="text-muted text-sm font-medium mb-4">The people behind the porch</p>
+      <h2 class="font-display text-4xl leading-tight">Andrea Comstock and Brian O'Meara</h2>
+      <div class="mt-8 space-y-6">
+        <div>
+          <p class="font-semibold text-espresso">A director's background</p>
+          <p class="text-[17px] leading-relaxed text-muted mt-1">Andrea worked as an arts administrator with the Florida Keys Council of the Arts for over 10 years, until becoming director of the Key West Art Center, a community art gallery with roots stretching back to the 1930s WPA era.</p>
+        </div>
+        <div>
+          <p class="font-semibold text-espresso">A captain's hands</p>
+          <p class="text-[17px] leading-relaxed text-muted mt-1">Brian is a light tackle charter boat captain who grew up hunting and fishing in and around Lake Charles, Louisiana. He led the restoration of the gallery building himself.</p>
+        </div>
+        <div>
+          <p class="font-semibold text-espresso">Why they came</p>
+          <p class="text-[17px] leading-relaxed text-muted mt-1">They moved to Apalachicola in 2014 after 30 years in the Florida Keys, and through the art they hope to increase awareness and support for the preservation of the natural environment.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section><!-- CTA band -->
+<section id="visit" class="bg-olive text-cream">
+  <div class="max-w-6xl mx-auto px-5 py-20">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div class="reveal">
+        <h2 class="font-display text-4xl md:text-5xl leading-tight">Plan a visit to the gallery</h2>
+        <p class="text-cream/85 text-lg mt-5 leading-relaxed">The gallery sits at the north end of Market Street in historic downtown Apalachicola, with wildlife, sporting and coastal work on the walls and guest artist shows through the season.</p>
+        <div class="flex flex-wrap gap-4 mt-8">
+          <a href="tel:850-370-1042" class="inline-block bg-cream text-olivedeep font-semibold px-6 py-3 rounded-xl hover:bg-sage transition-colors">Call 850-370-1042</a>
+          <a href="mailto:info@liveoakgalleryfl.com" class="inline-block border border-cream/60 text-cream font-semibold px-6 py-3 rounded-xl hover:bg-olivedeep transition-colors">Email the gallery</a>
+        </div>
+      </div>
+      <div class="reveal bg-olivedeep rounded-xl p-8">
+        <p class="font-display text-2xl mb-6">Hours and location</p>
+        <dl class="space-y-4 text-cream/90">
+          <div>
+            <dt class="text-sm text-sage font-medium">Open hours</dt>
+            <dd class="text-lg">Wednesday through Saturday, 12 to 5 p.m.</dd>
+          </div>
+          <div>
+            <dt class="text-sm text-sage font-medium">Address</dt>
+            <dd class="text-lg">156 Market Street<br>Apalachicola, Florida 32320</dd>
+          </div>
+          <div>
+            <dt class="text-sm text-sage font-medium">By appointment</dt>
+            <dd class="text-lg">Visits by appointment are also welcome.</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-espresso text-cream">
+  <div class="max-w-6xl mx-auto px-5 py-16">
+    <div class="grid md:grid-cols-4 gap-10">
+      <div>
+        <p class="font-display text-2xl mb-3">Live Oak Gallery</p>
+        <p class="text-cream/70 text-sm leading-relaxed">Wildlife, sporting and coastal art in a historic Apalachicola house, curated by Andrea Comstock and Brian O'Meara.</p>
+      </div>
+      <div>
+        <p class="font-semibold mb-3">Explore</p>
+        <ul class="space-y-2 text-cream/80">
+          <li><a href="#art" class="hover:text-cream transition-colors">The Art</a></li>
+          <li><a href="#story" class="hover:text-cream transition-colors">Our Story</a></li>
+          <li><a href="https://www.liveoakgalleryfl.com/artists-shows/" class="hover:text-cream transition-colors">Artists and Shows</a></li>
+          <li><a href="https://www.liveoakgalleryfl.com/about/" class="hover:text-cream transition-colors">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold mb-3">Visit</p>
+        <ul class="space-y-2 text-cream/80 text-sm">
+          <li>156 Market Street<br>Apalachicola, Florida 32320</li>
+          <li><a href="tel:850-370-1042" class="hover:text-cream transition-colors">850-370-1042</a></li>
+          <li><a href="mailto:info@liveoakgalleryfl.com" class="hover:text-cream transition-colors">info@liveoakgalleryfl.com</a></li>
+          <li>Wed through Sat, 12 to 5 p.m.</li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold mb-3">Follow</p>
+        <ul class="space-y-2 text-cream/80">
+          <li><a href="https://www.facebook.com/liveoakgallery/" class="hover:text-cream transition-colors">Facebook</a></li>
+          <li><a href="https://www.instagram.com/liveoakgallery/" class="hover:text-cream transition-colors">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="text-cream/50 text-sm mt-12">&copy; Live Oak Gallery, Apalachicola, Florida</p>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15 });
+document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+</body>
+</html>
