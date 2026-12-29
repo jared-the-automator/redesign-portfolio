@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colorado Fly Company: Flies by the Dozen</title>
+<meta name="description" content="High-quality trout, steelhead, and saltwater flies by the dozen and half dozen, from two Colorado brothers. Individually selected and tested on wild fish. Starting at $7 a dozen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        cream: '#f7f4ec',
+        bone: '#efe9db',
+        sage: '#7d8a5f',
+        olive: '#55603c',
+        espresso: '#2e2a21'
+      },
+      fontFamily: {
+        display: ['"DM Serif Display"', 'serif'],
+        body: ['"Work Sans"', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Colorado Fly Company",
+  "url": "https://www.coflyco.com/",
+  "email": "info@coflyco.com",
+  "logo": "https://www.coflyco.com/wp-content/uploads/2014/04/coflyco-logo-2.png",
+  "description": "High-quality fishing flies sold by the dozen and half dozen, from two Colorado brothers. Formerly YD Flies."
+}
+</script>
+<style>
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.revealed { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+  html { scroll-behavior: smooth; }
+</style>
+</head>
+<body class="bg-cream text-espresso font-body antialiased">
+
+<header class="sticky top-0 z-50 bg-cream/95 backdrop-blur border-b border-espresso/10">
+  <nav class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <a href="https://www.coflyco.com/" class="flex items-center">
+      <img src="https://www.coflyco.com/wp-content/uploads/2014/04/coflyco-logo-2.png" alt="Colorado Fly Company" class="h-10 w-auto">
+    </a>
+    <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <a href="#flies" class="hover:text-olive transition">The Flies</a>
+      <a href="https://www.coflyco.com/about/" class="hover:text-olive transition">Our Story</a>
+      <a href="mailto:info@coflyco.com" class="hover:text-olive transition">Contact</a>
+    </div>
+    <a href="#flies" class="bg-olive text-cream px-5 py-2.5 rounded-xl text-sm font-semibold hover:bg-espresso transition">Shop Flies</a>
+  </nav>
+</header>
+
+<section class="relative min-h-[100dvh] flex items-center overflow-hidden">
+  <img src="https://www.coflyco.com/wp-content/uploads/2013/10/CO_Fly_Co_Rainbow_Trout_HomeSlider.jpg" alt="Rainbow trout" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0" style="background: rgba(22,20,14,0.5);"></div>
+  <div class="absolute inset-0" style="background: linear-gradient(to right, rgba(22,20,14,0.55) 0%, rgba(22,20,14,0.2) 60%, rgba(22,20,14,0.1) 100%);"></div>
+  <div class="relative max-w-7xl mx-auto px-6 w-full py-24">
+    <div class="max-w-2xl">
+      <p class="uppercase tracking-[0.2em] text-sage text-sm font-semibold mb-5">Trout &#183; Steelhead &#183; Saltwater</p>
+      <h1 class="font-display text-5xl md:text-7xl leading-[1.04] text-cream mb-6">Flies by the Dozen, from Two Colorado Brothers</h1>
+      <p class="text-lg md:text-xl text-cream/90 mb-9 max-w-xl">They grew up fishing Colorado and run the shop between real jobs. Every pattern tested on wild fish.</p>
+      <a href="#flies" class="inline-block bg-sage text-espresso px-7 py-3.5 rounded-xl font-semibold hover:bg-cream transition">See the Flies</a>
+    </div>
+  </div>
+</section><section id="flies" class="max-w-7xl mx-auto px-6 py-24">
+  <div class="grid md:grid-cols-12 gap-12 items-center">
+    <div class="md:col-span-7 reveal">
+      <img src="https://www.coflyco.com/wp-content/uploads/2013/11/BrownTroutSlider1.jpg" alt="Brown trout" class="w-full rounded-xl object-cover shadow-sm">
+    </div>
+    <div class="md:col-span-5 reveal">
+      <p class="text-olive font-semibold text-sm mb-3">Why buy by the dozen</p>
+      <h2 class="font-display text-4xl md:text-5xl leading-tight mb-8">Great flies. By the Dozen and 1/2 Dozen.</h2>
+      <div class="space-y-7">
+        <div class="flex gap-5">
+          <span class="font-display text-3xl text-sage leading-none">01</span>
+          <p class="pt-1">Individually selected and tested on wild fish, so you know they work before they ever reach the water.</p>
+        </div>
+        <div class="flex gap-5">
+          <span class="font-display text-3xl text-sage leading-none">02</span>
+          <p class="pt-1">Sold by the dozen and half dozen. Fill the whole box without draining the account.</p>
+        </div>
+        <div class="flex gap-5">
+          <span class="font-display text-3xl text-sage leading-none">03</span>
+          <p class="pt-1">Starting at $7 a dozen, with money left in your pocket for the custom pattern at your local shop.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="story" class="bg-bone">
+  <div class="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-12 gap-12 items-center">
+    <div class="md:col-span-5 reveal">
+      <p class="text-olive font-semibold text-sm mb-3">Who is CoFlyCo</p>
+      <h2 class="font-display text-4xl md:text-5xl leading-tight mb-6">Two brothers that grew up in Colorado and love to fish.</h2>
+      <p class="text-lg mb-5">The biz started as YD Flies, over ten years ago, and has served thousands of anglers, all over the world. All while working real jobs.</p>
+      <p class="text-lg">We do this because we love the flies and the fish that eat them. And there is always more flies than time.</p>
+    </div>
+    <div class="md:col-span-7 reveal">
+      <img src="https://www.coflyco.com/wp-content/uploads/2013/10/Who-We-Be-690x370.jpg" alt="Who is Co Fly Co" class="w-full rounded-xl object-cover shadow-sm">
+    </div>
+  </div>
+</section><section class="max-w-7xl mx-auto px-6 py-24">
+  <div class="mb-14 reveal">
+    <p class="uppercase tracking-[0.2em] text-olive text-sm font-semibold mb-3">Current Favorites</p>
+    <h2 class="font-display text-4xl md:text-5xl leading-tight mb-4">These patterns are getting it done</h2>
+    <p class="text-lg max-w-2xl">Sold by the dozen and half dozen. These are the prices the shop lists today.</p>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div class="reveal bg-white rounded-xl overflow-hidden shadow-sm">
+      <img src="https://www.coflyco.com/wp-content/uploads/2014/04/Pheasant_Tail_Parachute.jpg" alt="Pheasant Tail Parachute" class="w-full aspect-square object-cover">
+      <div class="p-5 flex items-center justify-between">
+        <h3 class="font-semibold">Pheasant Tail Parachute</h3>
+        <span class="text-olive font-semibold whitespace-nowrap pl-3">$5.00-$9.00</span>
+      </div>
+    </div>
+    <div class="reveal bg-white rounded-xl overflow-hidden shadow-sm">
+      <img src="https://www.coflyco.com/wp-content/uploads/2013/12/Improved_Zebra_Midge_Black.jpg" alt="Zebra Midge Improved" class="w-full aspect-square object-cover">
+      <div class="p-5 flex items-center justify-between">
+        <h3 class="font-semibold">Zebra Midge Improved</h3>
+        <span class="text-olive font-semibold whitespace-nowrap pl-3">$5.00-$9.00</span>
+      </div>
+    </div>
+    <div class="reveal bg-white rounded-xl overflow-hidden shadow-sm">
+      <img src="https://www.coflyco.com/wp-content/uploads/2014/04/Crazy_Charlie_Pink.jpg" alt="Crazy Charlie" class="w-full aspect-square object-cover">
+      <div class="p-5 flex items-center justify-between">
+        <h3 class="font-semibold">Crazy Charlie</h3>
+        <span class="text-olive font-semibold whitespace-nowrap pl-3">$8.00-$14.00</span>
+      </div>
+    </div>
+    <div class="reveal bg-white rounded-xl overflow-hidden shadow-sm">
+      <img src="https://www.coflyco.com/wp-content/uploads/2013/11/Adams_Wingz_Dun_SciFly.jpg" alt="Adams Dun Wingz Sci-Fly" class="w-full aspect-square object-cover">
+      <div class="p-5 flex items-center justify-between">
+        <h3 class="font-semibold">Adams Dun Wingz Sci-Fly</h3>
+        <span class="text-olive font-semibold whitespace-nowrap pl-3">$6.00-$11.50</span>
+      </div>
+    </div>
+    <div class="reveal bg-white rounded-xl overflow-hidden shadow-sm">
+      <img src="https://www.coflyco.com/wp-content/uploads/2014/04/Crab_Brown.jpg" alt="Crab" class="w-full aspect-square object-cover">
+      <div class="p-5 flex items-center justify-between">
+        <h3 class="font-semibold">Crab</h3>
+        <span class="text-olive font-semibold whitespace-nowrap pl-3">$13.00-$24.00</span>
+      </div>
+    </div>
+    <div class="reveal bg-white rounded-xl overflow-hidden shadow-sm">
+      <img src="https://www.coflyco.com/wp-content/uploads/2013/11/Moffo_Puffhead_Tan.jpg" alt="Moffo Puff Head" class="w-full aspect-square object-cover">
+      <div class="p-5 flex items-center justify-between">
+        <h3 class="font-semibold">Moffo Puff Head</h3>
+        <span class="text-olive font-semibold whitespace-nowrap pl-3">$7.00-$12.00</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-espresso text-cream">
+  <div class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-14 items-center">
+    <div class="reveal">
+      <p class="text-sage font-semibold text-sm mb-3">The track record</p>
+      <h2 class="font-display text-4xl md:text-5xl leading-tight mb-6">Trusted by anglers for over ten years.</h2>
+      <p class="text-cream/75 text-lg mb-8">Formerly YD Flies, Colorado Fly Company has been filling fly boxes all over the world while keeping prices that make sense.</p>
+      <p class="font-display text-3xl text-sage">Just Add Water.</p>
+    </div>
+    <div class="grid grid-cols-2 gap-6 reveal">
+      <div class="border border-cream/15 rounded-xl p-6">
+        <div class="font-display text-4xl text-sage mb-2">10+</div>
+        <div class="text-cream/70 text-sm">years, formerly as YD Flies</div>
+      </div>
+      <div class="border border-cream/15 rounded-xl p-6">
+        <div class="font-display text-4xl text-sage mb-2">Thousands</div>
+        <div class="text-cream/70 text-sm">of anglers served, all over the world</div>
+      </div>
+      <div class="border border-cream/15 rounded-xl p-6">
+        <div class="font-display text-3xl text-sage mb-2 leading-tight">Wild-tested</div>
+        <div class="text-cream/70 text-sm">every pattern individually selected and tested on wild fish</div>
+      </div>
+      <div class="border border-cream/15 rounded-xl p-6">
+        <div class="font-display text-3xl text-sage mb-2 leading-tight">Guaranteed</div>
+        <div class="text-cream/70 text-sm">always satisfaction guaranteed</div>
+      </div>
+    </div>
+  </div>
+</section><section class="bg-olive">
+  <div class="max-w-7xl mx-auto px-6 py-16 text-center">
+    <h2 class="font-display text-4xl md:text-5xl text-cream mb-4">Fill your fly box. Keep your custom money.</h2>
+    <p class="text-cream/85 text-lg mb-8 max-w-2xl mx-auto">By the dozen and half dozen, starting at $7 a dozen. Email the shop to stock up.</p>
+    <a href="mailto:info@coflyco.com" class="inline-block bg-espresso text-cream px-8 py-4 rounded-xl font-semibold hover:bg-black transition">Email info@coflyco.com</a>
+  </div>
+</section>
+
+<footer class="bg-espresso text-cream/80">
+  <div class="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-3 gap-10">
+    <div>
+      <div class="font-display text-2xl text-cream mb-4">Colorado Fly Company</div>
+      <p class="text-cream/70">High-quality flies by the dozen, from two Colorado brothers. Just add water.</p>
+    </div>
+    <div>
+      <h3 class="text-cream font-semibold mb-4">Explore</h3>
+      <ul class="space-y-2">
+        <li><a href="#flies" class="hover:text-sage transition">The Flies</a></li>
+        <li><a href="https://www.coflyco.com/about/" class="hover:text-sage transition">Our Story</a></li>
+        <li><a href="mailto:info@coflyco.com" class="hover:text-sage transition">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="text-cream font-semibold mb-4">Contact</h3>
+      <ul class="space-y-2">
+        <li><a href="mailto:info@coflyco.com" class="hover:text-sage transition">info@coflyco.com</a></li>
+        <li>Colorado</li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-cream/10">
+    <div class="max-w-7xl mx-auto px-6 py-6 text-sm text-cream/60">Colorado Fly Company. Just Add Water.</div>
+  </div>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('revealed');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(function(el) { observer.observe(el); });
+</script>
+</body>
+</html>
